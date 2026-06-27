@@ -89,10 +89,8 @@ A full-stack educational platform built around **academic branch selection**, co
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhavana&layout=compact&theme=radical&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=23A91A1234&layout=compact&theme=radical&hide_border=true" width="48%" />
 </p>
-
-> 💡 *Replace `bhavana` above with your exact GitHub username if it differs, so the stats render correctly.*
 
 ---
 
