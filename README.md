@@ -2,8 +2,8 @@
 <h3 align="center">Full Stack Developer | MERN Stack Enthusiast | Problem Solver</h3>
 
 <p align="center">
-  <a href="https://linkedin.com/in/bhavana"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://github.com/bhavana"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="www.linkedin.com/in/bhavana-siva-sri-2a9168291"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/23A91A1234"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
   <a href="mailto:bhavanasivasrimalireddy@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
@@ -135,11 +135,9 @@ Seeking an **entry-level Full Stack Developer / Software Consulting Engineer** r
 ### 🔗 Social Links
 
 <p align="left">
-  <a href="https://linkedin.com/in/bhavana"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://github.com/bhavana"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="www.linkedin.com/in/bhavana-siva-sri-2a9168291"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/23A91A1234"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
-
-> 🌐 *Don't forget to swap in your actual Personal Portfolio link wherever you display this README!*
 
 ---
 
