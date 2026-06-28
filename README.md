@@ -65,14 +65,14 @@ I'm a B.Tech Information Technology student at **Aditya University** (CGPA: 9.47
 
 ### 💻 Featured Projects
 
-#### 📬 [MailOra](https://github.com/bhavana) *(Mar 2026 – Apr 2026)*
+#### 📬 [MailOra](https://github.com/nrokzzzz/mail-or-a-frontend-backend) *(Mar 2026 – Apr 2026)*
 A full-stack web app that automatically tracks **internships, jobs, and hackathon opportunities** straight from a user's email inbox.
 - Implemented **AI-based email classification** to extract deadlines and relevant links
 - Triggered automated reminders to help users avoid missing application windows
 - Designed a **personalized dashboard** for tailored job recommendations and application tracking
 - **Tech Stack:** React.js, Node.js, Express.js, MongoDB
 
-#### 🎓 [SkillHance](https://github.com/bhavana) *(Mar 2025 – Apr 2025)*
+#### 🎓 [SkillHance](https://github.com/23A91A1234/SkillHance_React) *(Mar 2025 – Apr 2025)*
 A full-stack educational platform built around **academic branch selection**, core subject resources, and career guidance for engineering students.
 - Architected interactive modules: subject-wise resource libraries, self-assessment quizzes, and study-abroad guidance content
 - Developed a fully **responsive frontend** optimized for cross-device accessibility and consistent UX
